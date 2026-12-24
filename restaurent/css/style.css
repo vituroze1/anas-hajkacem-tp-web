@@ -1,4 +1,4 @@
-/* ===== RESET ===== */
+
 * {
   margin: 0;
   padding: 0;
@@ -12,7 +12,7 @@ body {
   background-color: #fafafa;
 }
 
-/* ===== HEADER & NAV ===== */
+
 .header {
   background-color: #2c1810;
   position: sticky;
@@ -62,7 +62,7 @@ body {
   cursor: pointer;
 }
 
-/* ===== HERO ===== */
+
 .hero {
   background-color: #f5c77e;
   text-align: center;
@@ -97,7 +97,7 @@ body {
   background-color: #5a3422;
 }
 
-/* ===== SECTIONS ===== */
+
 .section {
   max-width: 1100px;
   margin: 0 auto;
@@ -111,7 +111,7 @@ body {
   font-size: 1.8rem;
 }
 
-/* ===== GRILLE DES PLATS (large, 3 colonnes) ===== */
+
 .plats-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -162,7 +162,7 @@ body {
   font-size: 1.15rem;
 }
 
-/* ===== À PROPOS ===== */
+
 .apropos p {
   max-width: 700px;
   margin: 0 auto;
@@ -170,7 +170,7 @@ body {
   font-size: 1.05rem;
 }
 
-/* ===== FORMULAIRE ===== */
+
 .form {
   max-width: 500px;
   margin: 0 auto;
@@ -203,7 +203,7 @@ body {
 .message.erreur { color: #c0392b; }
 .message.succes { color: #27ae60; }
 
-/* ===== FOOTER ===== */
+
 .footer {
   background-color: #2c1810;
   color: white;
@@ -231,7 +231,7 @@ body {
   color: #ccc;
 }
 
-/* ===== RESPONSIVE ===== */
+
 @media (max-width: 900px) {
   .plats-grid {
     grid-template-columns: repeat(2, 1fr);
