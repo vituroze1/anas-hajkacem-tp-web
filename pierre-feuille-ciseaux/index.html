@@ -1,1 +1,81 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre - Feuille - Ciseaux</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>✊ Pierre - Feuille - Ciseaux ✌️</h1>
+    <p>Premier à 5 points gagne !</p>
+  </header>
+
+  <main class="conteneur">
+
+    <!-- SCORES -->
+    <section class="scores">
+      <div class="score-box">
+        <p class="score-label">Vous</p>
+        <p class="score-valeur" id="scoreJoueur">0</p>
+      </div>
+      <div class="score-box">
+        <p class="score-label">Ordinateur</p>
+        <p class="score-valeur" id="scoreOrdinateur">0</p>
+      </div>
+    </section>
+
+    <!-- AFFICHAGE DU RÉSULTAT DE LA MANCHE -->
+    <section class="affichage">
+      <div class="choix-affiche">
+        <p class="choix-label">Vous</p>
+        <p class="choix-emoji" id="choixJoueurAffiche">❔</p>
+      </div>
+      <p class="vs">VS</p>
+      <div class="choix-affiche">
+        <p class="choix-label">Ordinateur</p>
+        <p class="choix-emoji" id="choixOrdiAffiche">❔</p>
+      </div>
+    </section>
+
+    <p id="resultatManche" class="resultat-manche">Choisissez une option pour commencer</p>
+
+    <!-- BOUTONS DE CHOIX -->
+    <section class="choix-boutons">
+      <button class="btn-choix" data-choix="pierre" aria-label="Pierre">
+        <span class="emoji">✊</span>
+        <span>Pierre</span>
+      </button>
+      <button class="btn-choix" data-choix="feuille" aria-label="Feuille">
+        <span class="emoji">✋</span>
+        <span>Feuille</span>
+      </button>
+      <button class="btn-choix" data-choix="ciseaux" aria-label="Ciseaux">
+        <span class="emoji">✌️</span>
+        <span>Ciseaux</span>
+      </button>
+    </section>
+
+    <!-- BOUTON RÉINITIALISER -->
+    <section class="reset-section">
+      <button id="btnReinitialiser" class="btn-reset">🔄 Réinitialiser</button>
+    </section>
+
+    <!-- HISTORIQUE -->
+    <section class="historique-section">
+      <h2>Historique des manches</h2>
+      <ul id="historique" class="historique"></ul>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 – TP Programmation Web</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
