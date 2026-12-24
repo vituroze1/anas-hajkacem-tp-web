@@ -1,1 +1,192 @@
 
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef2f7;
+  color: #333;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background-color: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.header p {
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+
+/* ===== CONTENEUR ===== */
+.conteneur {
+  flex: 1;
+  max-width: 550px;
+  width: 100%;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.carte {
+  background-color: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== CHAMPS ===== */
+.champ {
+  margin-bottom: 18px;
+}
+
+.champ label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.champ input,
+.champ select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: white;
+}
+
+.champ input:focus,
+.champ select:focus {
+  outline: none;
+  border-color: #1e293b;
+}
+
+/* ===== LIGNE DES UNITÉS ===== */
+.ligne-unites {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.ligne-unites .champ {
+  flex: 1;
+  margin-bottom: 18px;
+}
+
+.btn-inverser {
+  background-color: #e2e8f0;
+  border: none;
+  width: 45px;
+  height: 42px;
+  border-radius: 6px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  margin-bottom: 18px;
+  transition: background-color 0.2s;
+  flex-shrink: 0;
+}
+
+.btn-inverser:hover {
+  background-color: #cbd5e1;
+}
+
+/* ===== BOUTON CONVERTIR ===== */
+.btn-convertir {
+  width: 100%;
+  background-color: #1e293b;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 5px;
+}
+
+.btn-convertir:hover {
+  background-color: #0f172a;
+}
+
+/* ===== MESSAGE ERREUR ===== */
+.message-erreur {
+  color: #dc2626;
+  font-weight: 600;
+  font-size: 0.95rem;
+  min-height: 22px;
+  margin-top: 12px;
+  text-align: center;
+}
+
+/* ===== RÉSULTAT ===== */
+.resultat {
+  margin-top: 15px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 18px;
+  text-align: center;
+}
+
+.resultat-label {
+  font-size: 0.85rem;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.resultat-valeur {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #1e293b;
+  word-break: break-word;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background-color: #1e293b;
+  color: #94a3b8;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.85rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .carte {
+    padding: 20px;
+  }
+
+  .ligne-unites {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-inverser {
+    width: 100%;
+    margin-bottom: 18px;
+  }
+
+  .resultat-valeur {
+    font-size: 1.3rem;
+  }
+}
