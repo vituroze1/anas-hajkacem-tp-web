@@ -1,1 +1,68 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur d'unités</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>🔄 Convertisseur d'unités</h1>
+    <p>Longueur, masse et température</p>
+  </header>
+
+  <main class="conteneur">
+
+    <section class="carte">
+      <div class="champ">
+        <label for="categorie">Catégorie</label>
+        <select id="categorie">
+          <option value="longueur">Longueur</option>
+          <option value="masse">Masse</option>
+          <option value="temperature">Température</option>
+        </select>
+      </div>
+
+      <div class="champ">
+        <label for="valeur">Valeur à convertir</label>
+        <input type="text" id="valeur" placeholder="Ex: 25" inputmode="decimal">
+      </div>
+
+      <div class="ligne-unites">
+        <div class="champ">
+          <label for="uniteDepart">De</label>
+          <select id="uniteDepart"></select>
+        </div>
+
+        <button type="button" id="btnInverser" class="btn-inverser" aria-label="Inverser les unités" title="Inverser">
+          ⇄
+        </button>
+
+        <div class="champ">
+          <label for="uniteArrivee">Vers</label>
+          <select id="uniteArrivee"></select>
+        </div>
+      </div>
+
+      <button type="button" id="btnConvertir" class="btn-convertir">Convertir</button>
+
+      <p id="messageErreur" class="message-erreur"></p>
+
+      <div class="resultat" id="resultat">
+        <p class="resultat-label">Résultat</p>
+        <p class="resultat-valeur" id="valeurResultat">—</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 – TP Programmation Web</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
