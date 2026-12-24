@@ -22,5 +22,13 @@
 | 👤 CV / Portfolio | `cv-portfolio/` | [Ouvrir le CV](https://vituroze1.github.io/anas-hajkacem-tp-web/cv-portfolio/) |
 
 
+🤝 Projet de groupe – ATHLETIX
+
+
+- **Lien du site en ligne :** 👉 [Voir le site ATHLETIX](https://ayetallahsboui-stack.github.io/projet-web-equipe29/)
+- **Dépôt GitHub :** [projet-web-equipe29](https://github.com/ayetallahsboui-stack/projet-web-equipe29)
+
+---
+
 
 
