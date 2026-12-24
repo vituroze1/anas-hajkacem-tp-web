@@ -18,6 +18,7 @@
 | 🍽️ Site Restaurant | `restaurent/` | [Ouvrir le restaurant](https://vituroze1.github.io/anas-hajkacem-tp-web/restaurent/) |
 | 📝 Application To-Do List | `todo-list/` | [Ouvrir la To-Do List](https://vituroze1.github.io/anas-hajkacem-tp-web/todo-list/) |
 | 🔄 Convertisseur d'unités | `convertisseur/` | [Ouvrir le convertisseur](https://vituroze1.github.io/anas-hajkacem-tp-web/convertisseur/) |
+| ✊ Pierre-Feuille-Ciseaux | `pierre-feuille-ciseaux/` | [Ouvrir le jeu](https://vituroze1.github.io/anas-hajkacem-tp-web/pierre-feuille-ciseaux/) |
 
 
 
