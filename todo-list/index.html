@@ -1,1 +1,50 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>📝 Ma To-Do List</h1>
+    <p>Gérez vos tâches simplement.</p>
+  </header>
+
+  <main class="conteneur">
+
+    <section class="ajout">
+      <form id="formAjout" class="form-ajout">
+        <label for="nouvelleTache" class="sr-only">Nouvelle tâche</label>
+        <input type="text" id="nouvelleTache" placeholder="Ajouter une tâche..." autocomplete="off">
+        <button type="submit" class="btn-ajouter">Ajouter</button>
+      </form>
+    </section>
+
+    <section class="filtres" aria-label="Filtrer les tâches">
+      <button class="filtre actif" data-filtre="toutes">Toutes</button>
+      <button class="filtre" data-filtre="actives">Actives</button>
+      <button class="filtre" data-filtre="terminees">Terminées</button>
+    </section>
+
+    <section class="liste-section">
+      <ul id="listeTaches" class="liste-taches"></ul>
+      <p id="messageVide" class="message-vide">Aucune tâche pour le moment.</p>
+    </section>
+
+    <section class="compteur-section">
+      <p id="compteur" class="compteur">0 tâche restante</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 – TP Programmation Web</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
