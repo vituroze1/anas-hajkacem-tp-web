@@ -1,5 +1,5 @@
 
-/* ===== RESET ===== */
+
 * {
   margin: 0;
   padding: 0;
@@ -16,7 +16,7 @@ body {
   flex-direction: column;
 }
 
-/* ===== HEADER ===== */
+
 .header {
   background-color: #1e293b;
   color: white;
@@ -34,7 +34,7 @@ body {
   font-size: 0.95rem;
 }
 
-/* ===== CONTENEUR ===== */
+
 .conteneur {
   flex: 1;
   max-width: 550px;
@@ -50,7 +50,7 @@ body {
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
-/* ===== CHAMPS ===== */
+
 .champ {
   margin-bottom: 18px;
 }
@@ -78,7 +78,7 @@ body {
   border-color: #1e293b;
 }
 
-/* ===== LIGNE DES UNITÉS ===== */
+
 .ligne-unites {
   display: flex;
   align-items: flex-end;
@@ -107,7 +107,7 @@ body {
   background-color: #cbd5e1;
 }
 
-/* ===== BOUTON CONVERTIR ===== */
+
 .btn-convertir {
   width: 100%;
   background-color: #1e293b;
@@ -126,7 +126,7 @@ body {
   background-color: #0f172a;
 }
 
-/* ===== MESSAGE ERREUR ===== */
+
 .message-erreur {
   color: #dc2626;
   font-weight: 600;
@@ -136,7 +136,7 @@ body {
   text-align: center;
 }
 
-/* ===== RÉSULTAT ===== */
+
 .resultat {
   margin-top: 15px;
   background-color: #f8fafc;
@@ -161,7 +161,7 @@ body {
   word-break: break-word;
 }
 
-/* ===== FOOTER ===== */
+
 .footer {
   background-color: #1e293b;
   color: #94a3b8;
@@ -170,7 +170,7 @@ body {
   font-size: 0.85rem;
 }
 
-/* ===== RESPONSIVE ===== */
+
 @media (max-width: 480px) {
   .carte {
     padding: 20px;
