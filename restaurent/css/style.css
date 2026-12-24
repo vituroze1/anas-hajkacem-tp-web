@@ -1,4 +1,4 @@
-
+/* ===== RESET ===== */
 * {
   margin: 0;
   padding: 0;
@@ -12,7 +12,7 @@ body {
   background-color: #fafafa;
 }
 
-
+/* ===== HEADER & NAV ===== */
 .header {
   background-color: #2c1810;
   position: sticky;
@@ -53,7 +53,6 @@ body {
   color: #f5c77e;
 }
 
-
 .hamburger {
   display: none;
   background: none;
@@ -63,7 +62,7 @@ body {
   cursor: pointer;
 }
 
-
+/* ===== HERO ===== */
 .hero {
   background-color: #f5c77e;
   text-align: center;
@@ -98,7 +97,7 @@ body {
   background-color: #5a3422;
 }
 
-
+/* ===== SECTIONS ===== */
 .section {
   max-width: 1100px;
   margin: 0 auto;
@@ -112,11 +111,12 @@ body {
   font-size: 1.8rem;
 }
 
-
+/* ===== GRILLE DES PLATS (large, 3 colonnes) ===== */
 .plats-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
+  gap: 30px;
+  width: 100%;
 }
 
 .plat {
@@ -125,6 +125,8 @@ body {
   overflow: hidden;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
 }
 
 .plat:hover {
@@ -134,30 +136,33 @@ body {
 
 .plat img {
   width: 100%;
-  height: 180px;
+  height: 200px;
   object-fit: cover;
+  display: block;
 }
 
 .plat h3 {
   padding: 15px 15px 5px;
   color: #2c1810;
+  font-size: 1.2rem;
 }
 
 .plat p {
   padding: 0 15px;
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   color: #666;
+  flex-grow: 1;
 }
 
 .prix {
   display: block;
-  padding: 10px 15px 15px;
+  padding: 12px 15px 15px;
   font-weight: bold;
   color: #c0392b;
-  font-size: 1.1rem;
+  font-size: 1.15rem;
 }
 
-
+/* ===== À PROPOS ===== */
 .apropos p {
   max-width: 700px;
   margin: 0 auto;
@@ -165,7 +170,7 @@ body {
   font-size: 1.05rem;
 }
 
-
+/* ===== FORMULAIRE ===== */
 .form {
   max-width: 500px;
   margin: 0 auto;
@@ -189,26 +194,16 @@ body {
   font-size: 1rem;
 }
 
-.champ input:focus {
-  outline: none;
-  border-color: #2c1810;
-}
-
 .message {
   margin-top: 15px;
   font-weight: 600;
   text-align: center;
 }
 
-.message.erreur {
-  color: #c0392b;
-}
+.message.erreur { color: #c0392b; }
+.message.succes { color: #27ae60; }
 
-.message.succes {
-  color: #27ae60;
-}
-
-
+/* ===== FOOTER ===== */
 .footer {
   background-color: #2c1810;
   color: white;
@@ -236,19 +231,15 @@ body {
   color: #ccc;
 }
 
-
+/* ===== RESPONSIVE ===== */
 @media (max-width: 900px) {
   .plats-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-
 @media (max-width: 600px) {
- 
-  .hamburger {
-    display: block;
-  }
+  .hamburger { display: block; }
 
   .nav-links {
     display: none;
@@ -262,17 +253,13 @@ body {
     gap: 15px;
   }
 
-  .nav-links.ouvert {
-    display: flex;
-  }
+  .nav-links.ouvert { display: flex; }
 
   .plats-grid {
     grid-template-columns: 1fr;
   }
 
-  .hero h1 {
-    font-size: 1.7rem;
-  }
+  .hero h1 { font-size: 1.7rem; }
 
   .footer-contenu {
     flex-direction: column;
