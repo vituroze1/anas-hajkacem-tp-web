@@ -1,5 +1,5 @@
 
-/* ===== RESET ===== */
+
 * {
   margin: 0;
   padding: 0;
@@ -16,7 +16,7 @@ body {
   flex-direction: column;
 }
 
-/* ===== HEADER ===== */
+
 .header {
   background-color: #0f3460;
   text-align: center;
@@ -35,7 +35,7 @@ body {
   font-size: 0.95rem;
 }
 
-/* ===== CONTENEUR ===== */
+
 .conteneur {
   flex: 1;
   max-width: 700px;
@@ -44,7 +44,7 @@ body {
   padding: 0 20px;
 }
 
-/* ===== SCORES ===== */
+
 .scores {
   display: flex;
   justify-content: center;
@@ -73,7 +73,7 @@ body {
   color: #e94560;
 }
 
-/* ===== AFFICHAGE MANCHE ===== */
+
 .affichage {
   display: flex;
   justify-content: center;
@@ -117,7 +117,7 @@ body {
   color: #e94560;
 }
 
-/* ===== RÉSULTAT ===== */
+
 .resultat-manche {
   text-align: center;
   font-size: 1.15rem;
@@ -131,7 +131,7 @@ body {
 .resultat-manche.perdu { color: #e74c3c; }
 .resultat-manche.egalite { color: #f39c12; }
 
-/* ===== BOUTONS DE CHOIX ===== */
+
 .choix-boutons {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -170,7 +170,7 @@ body {
   cursor: not-allowed;
 }
 
-/* ===== BOUTON RESET ===== */
+
 .reset-section {
   text-align: center;
   margin-bottom: 30px;
@@ -192,7 +192,7 @@ body {
   background-color: #c73650;
 }
 
-/* ===== HISTORIQUE ===== */
+
 .historique-section {
   background-color: #16213e;
   padding: 20px;
@@ -230,7 +230,6 @@ body {
 
 .historique .details { color: #a0a0b0; font-size: 0.85rem; }
 
-/* ===== FOOTER ===== */
 .footer {
   background-color: #0f3460;
   text-align: center;
@@ -240,7 +239,7 @@ body {
   margin-top: 30px;
 }
 
-/* ===== RESPONSIVE ===== */
+
 @media (max-width: 500px) {
   .scores { gap: 20px; }
   .score-box { padding: 12px 22px; }
