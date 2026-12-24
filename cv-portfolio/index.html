@@ -1,1 +1,163 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Anas Hajkacem</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- BOUTON RETOUR EN HAUT -->
+  <button id="btnHaut" class="btn-haut" aria-label="Retour en haut" title="Retour en haut">↑</button>
+
+  <!-- HEADER + NAVIGATION -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#accueil" class="logo">Anas Hajkacem</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Bouton mode sombre / clair -->
+      <button id="btnTheme" class="btn-theme" aria-label="Changer de thème" title="Mode sombre / clair">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- SECTION ACCUEIL -->
+    <section id="accueil" class="section hero">
+      <div class="hero-contenu">
+        <img src="https://picsum.photos/200/200?random=10" alt="Photo de Anas Hajkacem" class="photo-profil">
+        <div>
+          <h1>Anas Hajkacem</h1>
+          <p class="sous-titre">Étudiant en Business Intelligence – ESEN La Manouba</p>
+          <p>Passionné par le développement web et l'analyse de données.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION FORMATION -->
+    <section id="formation" class="section">
+      <h2>Formation</h2>
+      <div class="grille">
+        <article class="carte">
+          <h3>2025 – 2027</h3>
+          <p><strong>Licence Business Intelligence</strong></p>
+          <p>ESEN – La Manouba</p>
+        </article>
+        <article class="carte">
+          <h3>2024 – 2025</h3>
+          <p><strong>Baccalauréat</strong></p>
+          <p>Lycée – Tunis</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION EXPÉRIENCES -->
+    <section id="experiences" class="section">
+      <h2>Expériences / Stages</h2>
+      <div class="grille">
+        <article class="carte">
+          <h3>2024</h3>
+          <p><strong>Stage – Développement Web</strong></p>
+          <p>Création de pages HTML/CSS et initiation à JavaScript.</p>
+        </article>
+        <article class="carte">
+          <h3>2023</h3>
+          <p><strong>Projet universitaire</strong></p>
+          <p>Analyse de données avec Excel et Python.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION COMPÉTENCES -->
+    <section id="competences" class="section">
+      <h2>Compétences</h2>
+      <ul class="competences">
+        <li>
+          <span>HTML5</span>
+          <div class="barre"><div class="barre-remplie" data-niveau="90"></div></div>
+        </li>
+        <li>
+          <span>CSS3</span>
+          <div class="barre"><div class="barre-remplie" data-niveau="80"></div></div>
+        </li>
+        <li>
+          <span>JavaScript</span>
+          <div class="barre"><div class="barre-remplie" data-niveau="70"></div></div>
+        </li>
+        <li>
+          <span>Python</span>
+          <div class="barre"><div class="barre-remplie" data-niveau="60"></div></div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SECTION PROJETS -->
+    <section id="projets" class="section">
+      <h2>Projets</h2>
+      <div class="grille">
+        <article class="carte">
+          <h3>Site Restaurant</h3>
+          <p>Site vitrine responsive avec menu hamburger et formulaire de réservation.</p>
+          <a href="../restaurent/" class="lien-projet">Voir le projet →</a>
+        </article>
+        <article class="carte">
+          <h3>To-Do List</h3>
+          <p>Application de gestion de tâches avec localStorage et filtres.</p>
+          <a href="../todo-list/" class="lien-projet">Voir le projet →</a>
+        </article>
+        <article class="carte">
+          <h3>Convertisseur d'unités</h3>
+          <p>Convertisseur longueur, masse et température.</p>
+          <a href="../convertisseur/" class="lien-projet">Voir le projet →</a>
+        </article>
+        <article class="carte">
+          <h3>Pierre-Feuille-Ciseaux</h3>
+          <p>Jeu contre l'ordinateur avec scores et historique.</p>
+          <a href="../pierre-feuille-ciseaux/" class="lien-projet">Voir le projet →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form id="formContact" class="form" novalidate>
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom">
+        </div>
+        <div class="champ">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="exemple@email.com">
+        </div>
+        <div class="champ">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Votre message..."></textarea>
+        </div>
+        <button type="submit" class="btn">Envoyer</button>
+        <p id="messageForm" class="message"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Anas Hajkacem – TP Programmation Web</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
